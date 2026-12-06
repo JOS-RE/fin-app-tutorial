@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FINA | Financial Analytics</title>
+<style>
+:root{--bg:#07111f;--panel:#0e1c2e;--panel2:#12243a;--line:#20354d;--text:#e9f1fb;--muted:#91a5bd;--cyan:#55d6c2;--blue:#7aa7ff;--gold:#f4c66a;--red:#ff7e8b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#122a43 0,transparent 36%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1200px;margin:auto;padding:28px 22px 60px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:22px}
+.brand{display:flex;gap:13px;align-items:center}.logo{width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,var(--cyan),#4389f5);display:grid;place-items:center;color:#07111f;font-weight:900;font-size:20px}.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}.brand h1{margin:0;font-size:24px;letter-spacing:.02em}.sub{color:var(--muted);font-size:13px}.pill{border:1px solid #28594f;color:var(--cyan);background:#0d2929;padding:7px 11px;border-radius:99px;font-size:12px}
+h2{font-size:18px;margin:26px 0 13px}.grid{display:grid;gap:14px}.stats{grid-template-columns:repeat(4,1fr)}.two{grid-template-columns:1.2fr .8fr}.three{grid-template-columns:repeat(3,1fr)}.card{background:linear-gradient(160deg,#102239,var(--panel));border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.metric{font-size:27px;font-weight:750;letter-spacing:-.03em;margin:4px 0}.label{font-size:12px;color:var(--muted)}.delta{font-size:12px;color:var(--cyan)}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tab{background:transparent;color:var(--muted);border:1px solid var(--line);padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:650}.tab.active{background:var(--cyan);color:#06201e;border-color:var(--cyan)}.view{display:none}.view.active{display:block}.card h3{margin:0 0 12px;font-size:15px}.muted{color:var(--muted)}.chart{width:100%;height:210px;display:block}.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}.table{width:100%;border-collapse:collapse;font-size:13px}.table th,.table td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line)}.table th{color:var(--muted);font-weight:600}.positive{color:var(--cyan)}.negative{color:var(--red)}.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.controls label{color:var(--muted);font-size:13px}.controls input,.controls select{background:#081525;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px}.barrow{display:grid;grid-template-columns:90px 1fr 45px;gap:10px;align-items:center;margin:12px 0;font-size:13px}.bar{height:10px;background:#20364d;border-radius:99px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:99px}.signal{display:inline-block;border-radius:7px;padding:4px 8px;font-size:11px;background:#12352f;color:var(--cyan)}.signal.warn{background:#3b2e17;color:var(--gold)}.code{background:#07111d;border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;color:#b8d4f5;font:12px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace}.step{display:flex;gap:12px;margin:13px 0}.num{flex:0 0 28px;height:28px;border-radius:8px;background:#18344b;color:var(--cyan);display:grid;place-items:center;font-weight:800}.btn{background:var(--cyan);border:0;border-radius:9px;padding:10px 14px;font-weight:800;color:#06201e;cursor:pointer}.foot{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.note{border-left:3px solid var(--gold);padding:10px 13px;background:#241f15;color:#d8c79e;border-radius:0 9px 9px 0;font-size:13px}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.two,.three{grid-template-columns:1fr}}@media(max-width:480px){.stats{grid-template-columns:1fr 1fr}.metric{font-size:22px}.wrap{padding:18px 13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">F</div><div><div class="eyebrow">Financial Intelligence • Demo</div><h1>FINA <span class="muted">/ Financial Analytics</span></h1><div class="sub">An interactive front-end showcase for a student-built analytics project</div></div></div>
+ <span class="pill">● Standalone HTML · No dependencies</span>
+</header>
+<section class="grid stats" style="margin-top:22px">
+ <div class="card"><div class="label">Illustrative portfolio value</div><div class="metric">₹10.84L</div><div class="delta">↗ 8.4% simulated return</div></div>
+ <div class="card"><div class="label">Annualized volatility</div><div class="metric">12.6%</div><div class="sub">Example risk measure</div></div>
+ <div class="card"><div class="label">Sharpe ratio</div><div class="metric">1.31</div><div class="delta">Risk-adjusted performance</div></div>
+ <div class="card"><div class="label">Analytics workspace</div><div class="metric">3 <span class="muted" style="font-size:15px">modules</span></div><div class="sub">Invest · Trade · Explore</div></div>
+</section>
+<nav class="tabs" aria-label="FINA modules">
+ <button class="tab active" data-view="invest">01 / Investing</button><button class="tab" data-view="trade">02 / Trading</button><button class="tab" data-view="advanced">03 / Advanced analytics</button><button class="tab" data-view="fork">04 / Fork walkthrough</button>
+</nav>
+<section id="invest" class="view active">
+ <div class="grid two">
+  <div class="card"><h3>Portfolio value · sample 12-month path</h3><canvas id="lineChart" class="chart" aria-label="Illustrative portfolio chart"></canvas><div class="legend"><span><i class="dot" style="background:var(--cyan)"></i>Portfolio</span><span><i class="dot" style="background:var(--blue)"></i>Benchmark</span></div></div>
+  <div class="card"><h3>Allocation snapshot</h3><div class="barrow"><span>Equities</span><div class="bar"><span style="width:55%"></span></div><b>55%</b></div><div class="barrow"><span>Bonds</span><div class="bar"><span style="width:25%;background:var(--blue)"></span></div><b>25%</b></div><div class="barrow"><span>Gold</span><div class="bar"><span style="width:12%;background:var(--gold)"></span></div><b>12%</b></div><div class="barrow"><span>Cash</span><div class="bar"><span style="width:8%;background:#8295ac"></span></div><b>8%</b></div><p class="sub">Illustrative weights, not a recommendation.</p></div>
+ </div>
+ <div class="grid two" style="margin-top:14px">
+  <div class="card"><h3>Optimization sandbox</h3><p class="muted">Move the risk-free rate to see the displayed illustrative Sharpe ratio update.</p><div class="controls"><label for="rf">Risk-free rate</label><input id="rf" type="range" min="0" max="8" step=".25" value="6"><strong id="rfval">6.00%</strong></div><div class="metric" id="sharpe">1.31</div><div class="label">Demo Sharpe · simplified, not computed from live market data</div></div>
+  <div class="card"><h3>Optimization approaches</h3><table class="table"><tr><th>Method</th><th>Objective</th><th>Constraint</th></tr><tr><td>Minimum variance</td><td>Reduce volatility</td><td>Long-only</td></tr><tr><td>Maximum Sharpe</td><td>Risk-adjusted return</td><td>Long-only</td></tr></table></div>
+ </div>
+</section>
+<section id="trade" class="view">
+ <div class="grid two"><div class="card"><h3>Technical signal monitor</h3><canvas id="tradeChart" class="chart"></canvas><div class="legend"><span><i class="dot" style="background:var(--cyan)"></i>Price</span><span><i class="dot" style="background:var(--gold)"></i>SMA</span></div></div><div class="card"><h3>Strategy cards</h3><p><span class="signal">SMA crossover</span> Trend-following illustration</p><p><span class="signal warn">RSI monitor</span> Momentum / overbought-oversold context</p><p><span class="signal">Triple SMA</span> Custom fast / medium / slow windows</p><p><span class="signal warn">GARCH(1,1)</span> Conditional volatility modelling</p><div class="note">Signals here are mock examples. They do not use market feeds or issue trade advice.</div></div></div>
+</section>
+<section id="advanced" class="view">
+ <div class="grid three"><div class="card"><div class="eyebrow">Time series</div><h3>VAR</h3><p class="muted">Explore dynamic relationships among multiple time series and lagged variables.</p><span class="signal">Multivariate dynamics</span></div><div class="card"><div class="eyebrow">Cointegration</div><h3>VECM + Johansen</h3><p class="muted">Investigate long-run equilibrium relationships and short-run adjustment.</p><span class="signal">Rank testing</span></div><div class="card"><div class="eyebrow">State-space</div><h3>Dynamic Linear Model</h3><p class="muted">Represent evolving latent states and observations over time.</p><span class="signal">Time-varying state</span></div></div>
+ <div class="card" style="margin-top:14px"><h3>Conceptual analysis pipeline</h3><div class="barrow"><span>Input series</span><div class="bar"><span style="width:100%"></span></div><b>01</b></div><div class="barrow"><span>Stationarity</span><div class="bar"><span style="width:78%;background:var(--blue)"></span></div><b>02</b></div><div class="barrow"><span>Model fit</span><div class="bar"><span style="width:58%;background:var(--gold)"></span></div><b>03</b></div><div class="barrow"><span>Diagnostics</span><div class="bar"><span style="width:38%;background:#8295ac"></span></div><b>04</b></div><p class="sub">Progress bars are a visual sequence, not actual model execution.</p></div>
+</section>
+<section id="fork" class="view">
+ <div class="grid two"><div class="card"><h3>Fork FINA and make it yours</h3><p class="muted">A beginner-friendly GitHub flow to create your own copy, clone it locally, and start experimenting.</p>
+  <div class="step"><div class="num">1</div><div><b>Open the repository</b><p class="sub">Visit <a href="https://github.com/JOS-RE/Financial-analytics" target="_blank" rel="noopener" style="color:var(--cyan)">JOS-RE/Financial-analytics</a>.</p></div></div>
+  <div class="step"><div class="num">2</div><div><b>Fork it</b><p class="sub">Click Fork, choose your GitHub account, and create your personal copy.</p></div></div>
+  <div class="step"><div class="num">3</div><div><b>Clone your fork</b><p class="sub">Use your fork's URL, not the upstream URL, for your working copy.</p></div></div>
+  <div class="step"><div class="num">4</div><div><b>Create a branch</b><p class="sub">Keep your experiment separate from the default branch.</p></div></div>
+  <div class="step"><div class="num">5</div><div><b>Install and run</b><p class="sub">Follow the repository README and requirements. For a Streamlit app, commonly: <code>pip install -r requirements.txt</code> then <code>streamlit run app.py</code> (verify filenames in the repo).</p></div></div>
+ </div><div class="card"><h3>Git commands after forking</h3><pre class="code"># Clone YOUR fork
+git clone https://github.com/YOUR-USERNAME/Financial-analytics.git
+cd Financial-analytics
+
+# Create a feature branch
+git checkout -b feature/my-first-change
+
+# Make edits, then commit
+git add .
+git commit -m "Add my first improvement"
+git push -u origin feature/my-first-change</pre><p class="muted">To contribute back, open a Pull Request from your fork/branch to the original repository.</p><button class="btn" id="copy">Copy commands</button><p id="copymsg" class="sub" aria-live="polite"></p></div></div>
+ <div class="note" style="margin-top:14px">Teaching tip: explain fork (server-side copy), clone (local copy), branch (isolated line of work), commit (saved change), push (upload branch), and pull request (propose contribution).</div>
+</section>
+<footer class="foot">FINA concept showcase · All figures and charts are synthetic illustrations · Not investment advice · Built as a single HTML file with inline CSS and JavaScript.</footer>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('.tab')];tabs.forEach(b=>b.addEventListener('click',()=>{tabs.forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===b.dataset.view));drawCharts();}));
+const rf=document.getElementById('rf');rf.addEventListener('input',()=>{let v=+rf.value;document.getElementById('rfval').textContent=v.toFixed(2)+'%';document.getElementById('sharpe').textContent=(1.31-(v-6)*.045).toFixed(2);});
+function draw(canvasId,series1,series2){const c=document.getElementById(canvasId);if(!c||!c.offsetParent)return;const dpr=window.devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=w*dpr;c.height=h*dpr;const x=c.getContext('2d');x.scale(dpr,dpr);const pad=18; x.strokeStyle='#20354d';x.lineWidth=1;for(let i=0;i<4;i++){let y=pad+i*(h-2*pad)/3;x.beginPath();x.moveTo(pad,y);x.lineTo(w-pad,y);x.stroke()}function plot(arr,color){let min=Math.min(...arr),max=Math.max(...arr);x.beginPath();arr.forEach((v,i)=>{let px=pad+i*(w-2*pad)/(arr.length-1),py=h-pad-(v-min)/(max-min||1)*(h-2*pad);i?x.lineTo(px,py):x.moveTo(px,py)});x.strokeStyle=color;x.lineWidth=2.5;x.stroke()}plot(series1,'#55d6c2');plot(series2,'#7aa7ff')}
+const a=[100,101,98,103,105,104,108,107,111,110,114,118,116,121,124,122,128,130,127,134,137,135,140,145],b=[100,101,102,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122];
+const p=[50,51,49,52,54,53,55,54,57,56,58,60,59,62,61,64,63,65,67,66,68,70,69,72],s=[50,50.5,50.8,51,51.5,52,52.4,53,53.4,54,54.5,55,55.4,56,56.5,57,57.5,58,58.5,59,60,60.5,61,62];
+function drawCharts(){draw('lineChart',a,b);draw('tradeChart',p,s)}window.addEventListener('resize',drawCharts);drawCharts();
+document.getElementById('copy').addEventListener('click',async()=>{const txt=document.querySelector('.code').innerText;try{await navigator.clipboard.writeText(txt);document.getElementById('copymsg').textContent='Commands copied.'}catch(e){document.getElementById('copymsg').textContent='Clipboard access blocked; select and copy the commands manually.'}});
+</script>
+</body></html>
