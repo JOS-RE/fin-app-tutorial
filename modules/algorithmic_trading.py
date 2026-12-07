@@ -10,7 +10,7 @@ def render():
     st.title("Algorithmic Trading")
     st.write("Build and evaluate a simple rule-based trading strategy.")
 
-    # ============================================================
+    # ==============================================================
     # ########## MAKE CHANGES HERE: STRATEGY SETTINGS ##########
     # ============================================================
 
